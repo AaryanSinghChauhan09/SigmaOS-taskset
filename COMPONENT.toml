@@ -1,0 +1,17 @@
+[component]
+name = "taskset"
+tier = 1
+stability = "beta"
+language = "rust"
+license = "GPL-3.0-or-later"
+description = "Show or change CPU affinity of a process: hex-mask and cpu-list specs, -p query/set reporting, -a all-threads, exec mode (util-linux taskset port)"
+upstream = ["util-linux"]
+
+[contract]
+provides = ["taskset", "sigmaos-taskset", "cpu-affinity"]
+depends_on = []
+
+[maturity]
+status = "Beta"
+test_evidence = "21 tests green; differential vs util-linux 2.41.3 taskset byte-identical stdout/stderr/rc across 16 invocations"
+next_milestone = "none — flag-complete port"
