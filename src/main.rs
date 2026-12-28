@@ -191,7 +191,7 @@ fn main() -> ExitCode {
         return ExitCode::from(0);
     }
     if c.version {
-        println!("taskset from util-linux 2.41.3 (sigmaos-taskset 0.1.0)");
+        println!("taskset from util-linux 2.41.3");
         return ExitCode::from(0);
     }
 

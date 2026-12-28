@@ -29,4 +29,4 @@ Beta — implemented, tested, oracle-verified.
 
 - Mask display folds the set into u128 hex — systems with >128 possible
   CPUs would truncate the display (kernel still enforces correctly).
-- `-V` prints SigmaOS branding appended to the util-linux version line.
+- `-V` prints the util-linux version line verbatim.
