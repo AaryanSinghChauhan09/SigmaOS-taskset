@@ -1,4 +1,4 @@
-# AGENTS.md — taskset
+# AGENTS.md — SigmaOS-taskset
 
 ## Build & Test
 

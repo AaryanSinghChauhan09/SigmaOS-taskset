@@ -1,4 +1,4 @@
-# STATUS — SigmaOS-taskset
+# STATUS — SigmaOS-SigmaOS-taskset
 
 ## Maturity
 
