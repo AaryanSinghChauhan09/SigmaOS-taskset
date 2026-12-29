@@ -1,4 +1,4 @@
-# SigmaOS-SigmaOS-taskset
+# SigmaOS-taskset
 
 `taskset` shows or changes the CPU affinity of a process — a faithful
 port of util-linux `taskset(1)` (2.41 semantics).
