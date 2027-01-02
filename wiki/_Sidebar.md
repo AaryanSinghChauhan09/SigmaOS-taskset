@@ -1,6 +1,7 @@
 ## SigmaOS-taskset
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-taskset — Development Plan
 - [taskset_Wiki](taskset_Wiki.md) — SigmaOS-taskset Component Wiki
 
 ## Fleet
